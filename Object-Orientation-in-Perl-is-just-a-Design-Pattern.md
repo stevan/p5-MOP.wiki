@@ -1,6 +1,3 @@
-Object Orientation in Perl is just a Design Pattern
----------------------------------------------------
-
 The mechanisms of OO Perl are few and they all operate off of 
 the assumption that users have followed the agreed upon patterns.
 
