@@ -1,1 +1,1 @@
-Welcome to the p5-mop wiki!
+[Object Orientation in Perl is just a Design Pattern]
