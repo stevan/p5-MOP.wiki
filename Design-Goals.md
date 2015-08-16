@@ -1,0 +1,2 @@
+- Use as many existing features of Perl as possible
+- Do as much as possible at compile time to make things easy (and cheap) at runtime
