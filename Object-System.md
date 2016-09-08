@@ -15,5 +15,8 @@ My proposal is to add to the list of magic variables with;
 Then to establish some conventions such as;
 
 * predeclared subroutines are treated as abstract methods
+* standard instance creation protocol
+    * most easily done with a common base class (`mop::object`) 
+ 
 
 
