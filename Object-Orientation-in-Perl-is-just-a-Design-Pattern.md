@@ -8,20 +8,31 @@ the assumption that users have followed the agreed upon patterns.
    a package (class)
 - methods are dispatched using the `->` operator
 
-This proposal aims to add a few more items to the pattern.
+This proposal aims to add feature support for roles and for specifying 
+attributes (or slots). In order to do this, we want to add a few more 
+things to the pattern.
 
 - roles are just packages
 - role methods are subs that are defined in a package
     - inherited methods are ignored
     - imported subs are ignored
-- required (abstract) methods are just pre-declared subs
+- required methods are just pre-declared subs (`sub foo;`)
 - `our @DOES` is used to store role relationships
 - `our %HAS` is used to store attribute/member/slot 
   information
 
-... and not strictly needed, but very nice to have.
+As with the other patterns, we will need to invoke certain "magic" in 
+order to integrate them into the language, but in general these 
+mechanisms can be accomplished manually using a few functions that 
+are called from well placed `BEGIN` blocks.
 
-- an absract class is a class which has one or more 
-  required methods
-- it is possible to close a class/package, which implies
-  a promise of no future alteration will be done
+A few nice features just "happen" that I would like to capitalize upon.
+
+- Abstract classes, they are basically a class which has one or more 
+  required methods. 
+    - The same "required" methods we have in roles can be abstract 
+      methods in abstract classes. 
+- It is possible to close a class/package (see [[Module System]]), which 
+  implies a promise of no future alteration will be done, which means 
+  we can do some work to optimize things.
+
