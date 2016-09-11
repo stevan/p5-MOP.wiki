@@ -1,6 +1,6 @@
 __Use as many existing features of Perl as possible__
 
-...
+The less code we have to write the better, Nuff Said. 
 
 __Do as much as possible at compile time to make things easy (and cheap) at runtime__
 
