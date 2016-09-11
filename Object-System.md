@@ -1,4 +1,4 @@
-[[Object Orientation in Perl is just a Design Pattern]]
+I suggest reading the [[Object Orientation in Perl is just a Design Pattern]] page first, it will help, this page is more about the specifics of the implementation.
 
 My proposal is to add to the list of magic variables with;
 
